@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../module/home/styles/home.css";
 
 @layer base {
   html,
